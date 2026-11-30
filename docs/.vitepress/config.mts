@@ -1,28 +1,19 @@
 import { defineConfig } from 'vitepress'
 
-// https://vitepress.dev/reference/site-config
+const nav = (p: string, t: string[]) =>
+  ['', 'sobre', 'missao', 'produtos', 'recursos', 'contato'].map((s, i) => ({ text: t[i], link: `${p}/${s}` }))
+
 export default defineConfig({
-  title: "ForgeUp 3D",
-  description: "Esse é o site de um projeto de três jovens que estão, por meio da impressão 3d, buscando facilitar o acesso a placas de braille para instituições de auxílio a pessoas com deficiência na região de São Paulo, capital.",
+  title: 'ForgeUp 3D',
+  base: '/ForgeUp3d/',
+  cleanUrls: true,
+  appearance: false,
+  locales: {
+    root: { label: 'Português', lang: 'pt-BR', themeConfig: { nav: nav('', ['Início', 'Sobre nós', 'Nossa missão', 'Produtos', 'Recursos', 'Contato']) } },
+    en: { label: 'English', lang: 'en', themeConfig: { nav: nav('/en', ['Home', 'About us', 'Our mission', 'Products', 'Resources', 'Contact']) } },
+    es: { label: 'Español', lang: 'es', themeConfig: { nav: nav('/es', ['Inicio', 'Sobre nosotros', 'Nuestra misión', 'Productos', 'Recursos', 'Contacto']) } },
+  },
   themeConfig: {
-    // https://vitepress.dev/reference/default-theme-config
-    nav: [
-      { text: 'Home', link: '/' },
-      { text: 'Examples', link: '/markdown-examples' }
-    ],
-
-    sidebar: [
-      {
-        text: 'Examples',
-        items: [
-          { text: 'Markdown Examples', link: '/markdown-examples' },
-          { text: 'Runtime API Examples', link: '/api-examples' }
-        ]
-      }
-    ],
-
-    socialLinks: [
-      { icon: 'github', link: 'https://github.com/vuejs/vitepress' }
-    ]
-  }
+    socialLinks: [{ icon: 'github', link: 'https://github.com/azmtek/ForgeUp3d' }],
+  },
 })
