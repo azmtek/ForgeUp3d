@@ -1,0 +1,130 @@
+diff --git a/docs/.vitepress/theme/style.css b/docs/.vitepress/theme/style.css
+index 5462c13..34c9394 100644
+--- a/docs/.vitepress/theme/style.css
++++ b/docs/.vitepress/theme/style.css
+@@ -2,9 +2,9 @@
+   --vp-c-text-1: #000;
+   --vp-c-text-2: #000;
+   --vp-c-text-3: #000;
+-  --vp-c-brand-1: #ff6a00;
+-  --vp-c-brand-2: #ff6a00;
+-  --vp-c-brand-3: #ff6a00;
++  --vp-c-brand-1: #b34700;
++  --vp-c-brand-2: #b34700;
++  --vp-c-brand-3: #b34700;
+   --vp-font-family-base: 'Courier New', ui-monospace, monospace;
+   --vp-font-family-mono: 'Courier New', ui-monospace, monospace;
+   --vp-layout-max-width: 900px;
+@@ -22,10 +22,12 @@ h1, h2, h3 { text-transform: uppercase; letter-spacing: .08em; border: 0 !import
+ .VPDoc .aside { display: none; }
+ .VPDoc .content { padding: 0 !important; max-width: none !important; }
+ .VPDoc .content-container { max-width: none !important; }
+-.vp-doc { background: #fff; border: solid #000; border-width: 0 2px; padding: 2rem; min-height: calc(100vh - var(--vp-nav-height)); text-align: center; }
++.vp-doc { background: #fff; border: solid #000; border-width: 0 2px; padding: 2rem; min-height: calc(100vh - var(--vp-nav-height)); text-align: left; }
+ .vp-doc img { display: block; margin: 1rem auto; }
+ .vp-doc ul { list-style: none; padding: 0; }
+-:root { --vp-c-brand-soft: #ff6a0033; --vp-c-text-selection: #ff6a0055; }
+-::selection { background: #ff6a0066; color: #000; }
+-.vp-doc a:hover, .VPNavBarMenuLink:hover { color: #ff6a00; }
++:root { --vp-c-brand-soft: #b3470026; --vp-c-text-selection: #b3470044; }
++::selection { background: #b3470055; color: #000; }
++.vp-doc a:hover, .VPNavBarMenuLink:hover { color: #b34700; }
+ .header-anchor { display: none; }
++:focus-visible { outline: 3px solid #000 !important; outline-offset: 2px; box-shadow: 0 0 0 5px #fff; }
++@media (prefers-reduced-motion: reduce) { *, ::before, ::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
+diff --git a/docs/en/index.md b/docs/en/index.md
+index 9feb63a..e616c3c 100644
+--- a/docs/en/index.md
++++ b/docs/en/index.md
+@@ -2,4 +2,4 @@
+ 
+ We use 3D printing to make braille signs easier to get for organizations that support people with disabilities in São Paulo city.
+ 
+-![placeholder](/placeholder.svg)
++![](/placeholder.svg)
+diff --git a/docs/en/produtos.md b/docs/en/produtos.md
+index c1f209c..88e5e20 100644
+--- a/docs/en/produtos.md
++++ b/docs/en/produtos.md
+@@ -2,6 +2,6 @@
+ 
+ 3D-printed braille signs. (Placeholder text.)
+ 
+-![placeholder](/placeholder.svg)
++![](/placeholder.svg)
+ 
+ Coming soon: preview and download the STL files.
+diff --git a/docs/en/sobre.md b/docs/en/sobre.md
+index 8a0732c..3ab71d8 100644
+--- a/docs/en/sobre.md
++++ b/docs/en/sobre.md
+@@ -2,4 +2,4 @@
+ 
+ We are three young people who want to make information more accessible. (Placeholder text.)
+ 
+-![placeholder](/placeholder.svg)
++![](/placeholder.svg)
+diff --git a/docs/es/index.md b/docs/es/index.md
+index 4b2bef5..1fe4f0d 100644
+--- a/docs/es/index.md
++++ b/docs/es/index.md
+@@ -2,4 +2,4 @@
+ 
+ Usamos impresión 3D para facilitar el acceso a placas de braille para instituciones que apoyan a personas con discapacidad en la ciudad de São Paulo.
+ 
+-![placeholder](/placeholder.svg)
++![](/placeholder.svg)
+diff --git a/docs/es/produtos.md b/docs/es/produtos.md
+index 87fb3f5..984ae72 100644
+--- a/docs/es/produtos.md
++++ b/docs/es/produtos.md
+@@ -2,6 +2,6 @@
+ 
+ Placas de braille impresas en 3D. (Texto de ejemplo.)
+ 
+-![placeholder](/placeholder.svg)
++![](/placeholder.svg)
+ 
+ Próximamente: visualiza y descarga los archivos STL.
+diff --git a/docs/es/sobre.md b/docs/es/sobre.md
+index ecc671e..27885fa 100644
+--- a/docs/es/sobre.md
++++ b/docs/es/sobre.md
+@@ -2,4 +2,4 @@
+ 
+ Somos tres jóvenes unidos por las ganas de hacer la información más accesible. (Texto de ejemplo.)
+ 
+-![placeholder](/placeholder.svg)
++![](/placeholder.svg)
+diff --git a/docs/index.md b/docs/index.md
+index d64aa45..f1a9cff 100644
+--- a/docs/index.md
++++ b/docs/index.md
+@@ -2,4 +2,4 @@
+ 
+ Usamos impressão 3D para facilitar o acesso a placas de braille para instituições que apoiam pessoas com deficiência em São Paulo, capital.
+ 
+-![placeholder](/placeholder.svg)
++![](/placeholder.svg)
+diff --git a/docs/produtos.md b/docs/produtos.md
+index 9204bd7..d5f8fab 100644
+--- a/docs/produtos.md
++++ b/docs/produtos.md
+@@ -2,6 +2,6 @@
+ 
+ Placas de braille impressas em 3D. (Texto placeholder.)
+ 
+-![placeholder](/placeholder.svg)
++![](/placeholder.svg)
+ 
+ Em breve: visualize e baixe os arquivos STL.
+diff --git a/docs/sobre.md b/docs/sobre.md
+index cbc79ba..da42945 100644
+--- a/docs/sobre.md
++++ b/docs/sobre.md
+@@ -2,4 +2,4 @@
+ 
+ Somos três jovens unidos pela vontade de tornar a informação mais acessível. (Texto placeholder.)
+ 
+-![placeholder](/placeholder.svg)
++![](/placeholder.svg)
