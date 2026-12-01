@@ -1,3 +1,3 @@
 # Contato
 
-Escreva para [forgeup3d@gmail.com](mailto:forgeup3d@gmail.com).
+Para encomendas, dúvidas ou parcerias, escreva para [forgeup3d@gmail.com](mailto:forgeup3d@gmail.com).
