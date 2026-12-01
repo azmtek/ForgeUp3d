@@ -4,8 +4,9 @@ We are Rafael, Mafe and Oscar, three young people from Colégio Etapa. The proje
 
 ## Who does what
 
-- **Rafael:** product and prototypes, CAD modeling, tactile testing of the braille slates, and climbing sales.
-- **Mafe and Oscar:** this website, Instagram, and aviation sales.
+- **Rafael:** CAD modeling, tactile testing of the braille slate, and climbing sales.
+- **Mafe:** CAD modeling and this website.
+- **Oscar:** this website and Instagram.
 
 ## How it works
 

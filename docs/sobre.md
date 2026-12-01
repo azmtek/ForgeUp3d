@@ -4,8 +4,9 @@ Somos Rafael, Mafe e Oscar, três jovens do Colégio Etapa. O projeto foi aprese
 
 ## Quem faz o quê
 
-- **Rafael:** produto e protótipos, modelagem em CAD, testes de toque nas placas de braille e vendas para escalada.
-- **Mafe e Oscar:** este site, o Instagram e vendas para aviação.
+- **Rafael:** modelagem em CAD, testes de toque da placa de braille e vendas para escalada.
+- **Mafe:** modelagem em CAD e este site.
+- **Oscar:** este site e o Instagram.
 
 ## Como funciona
 
