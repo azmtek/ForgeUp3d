@@ -7,7 +7,6 @@ export default defineConfig({
   title: 'ForgeUp 3D',
   base: '/ForgeUp3d/',
   cleanUrls: true,
-  appearance: false,
   locales: {
     root: { label: 'Português', lang: 'pt-BR', themeConfig: { nav: nav('', ['Início', 'Sobre nós', 'Nossa missão', 'Produtos', 'Recursos', 'Contato']) } },
     en: { label: 'English', lang: 'en', themeConfig: { nav: nav('/en', ['Home', 'About us', 'Our mission', 'Products', 'Resources', 'Contact']) } },
